@@ -1,0 +1,30 @@
+{
+  "name": "machupicchu-wood",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate && node scripts/static-files.mjs",
+    "typecheck": "nuxt typecheck",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/cormorant-garamond": "^5.0.0",
+    "@fontsource-variable/manrope": "^5.0.0",
+    "@tailwindcss/vite": "^4.0.0",
+    "gsap": "^3.13.0",
+    "@lucide/vue": "^1.80.0",
+    "nuxt": "^4.0.0",
+    "tailwindcss": "^4.0.0",
+    "vue": "^3.5.0",
+    "vue-router": "^5.5.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.0.0",
+    "typescript": "~5.9.0",
+    "vue-tsc": "^3.1.0"
+  }
+}

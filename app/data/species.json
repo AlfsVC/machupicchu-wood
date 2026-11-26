@@ -1,0 +1,903 @@
+[
+  {
+    "nombre": "Anacaspi",
+    "descripcion": "Árbol de 30 m o más, tronco cilíndrico y aletas basales; copa poco abierta y corteza que se desprende en placas irregulares.",
+    "cientifico": "Apuleia leiocarpa",
+    "imagen": "anacaspi-material.jpg",
+    "caracteristicas": [
+      [
+        "Nombre comercial internacional",
+        "Grapia"
+      ]
+    ],
+    "fisicas": [
+      [
+        "Densidad básica",
+        "0.70 g/cm³"
+      ],
+      [
+        "Contracción tangencial",
+        "6.40 %"
+      ],
+      [
+        "Contracción radial",
+        "4.20 %"
+      ],
+      [
+        "Contracción volumétrica",
+        "10.60 %"
+      ],
+      [
+        "Relación T/R",
+        "1.52"
+      ]
+    ],
+    "mecanicas": [
+      [
+        "Módulo de elasticidad en flexión",
+        "110,500 kg/cm²"
+      ],
+      [
+        "Módulo de rotura en flexión",
+        "856.00 kg/cm²"
+      ],
+      [
+        "Compresión paralela (RM)",
+        "452.60 kg/cm²"
+      ],
+      [
+        "Compresión perpendicular (ELP)",
+        "84.70 kg/cm²"
+      ],
+      [
+        "Corte paralelo a las fibras",
+        "114.50 kg/cm²"
+      ],
+      [
+        "Dureza en los lados",
+        "717.70 kg/cm²"
+      ],
+      [
+        "Tenacidad (resistencia al choque)",
+        "4.08 kg-m"
+      ]
+    ],
+    "trabajo": [],
+    "usos": [],
+    "slug": "anacaspi",
+    "cardScientific": "Apuleia leiocarpa",
+    "commercial": "Grapia"
+  },
+  {
+    "nombre": "Cachimbo",
+    "descripcion": "Ficha de Cachimbo identificado como Cariniana domestica. Las características particulares de Cachimbo blanco (Cariniana decandra) corresponden a otra ficha y no se mezclan aquí.",
+    "cientifico": "Cariniana domestica",
+    "imagen": "cachimbo-material.jpg",
+    "caracteristicas": [
+      [
+        "Nombre comercial internacional",
+        "Jaquetiba"
+      ]
+    ],
+    "fisicas": [],
+    "mecanicas": [],
+    "trabajo": [],
+    "usos": [],
+    "slug": "cachimbo",
+    "cardScientific": "Cariniana domestica",
+    "commercial": "Cachimbo / Cariniana"
+  },
+  {
+    "nombre": "Catahua",
+    "descripcion": "Madera de color crema a marrón amarillento pálido, liviana y adecuada para diversos usos de carpintería y embalaje.",
+    "cientifico": "Hura crepitans L.",
+    "imagen": "catahua-material.jpg",
+    "caracteristicas": [
+      [
+        "Nombre comercial internacional",
+        "Assacú"
+      ],
+      [
+        "Color",
+        "Duramen crema a marrón amarillento pálido; albura blanco amarillenta"
+      ],
+      [
+        "Grano",
+        "Generalmente entrecruzado; puede ser recto"
+      ],
+      [
+        "Textura",
+        "Fina"
+      ],
+      [
+        "Veteado",
+        "Poco marcado"
+      ]
+    ],
+    "fisicas": [
+      [
+        "Densidad básica",
+        "0.41 g/cm³"
+      ],
+      [
+        "Contracción tangencial",
+        "5.81 %"
+      ],
+      [
+        "Contracción radial",
+        "3.43 %"
+      ],
+      [
+        "Contracción volumétrica",
+        "9.00 %"
+      ],
+      [
+        "Relación T/R",
+        "1.69"
+      ]
+    ],
+    "mecanicas": [
+      [
+        "Módulo de elasticidad en flexión",
+        "68,000 kg/cm²"
+      ],
+      [
+        "Módulo de rotura en flexión",
+        "401 kg/cm²"
+      ],
+      [
+        "Compresión paralela (RM)",
+        "126 kg/cm²"
+      ],
+      [
+        "Compresión perpendicular (ELP)",
+        "28 kg/cm²"
+      ],
+      [
+        "Corte paralelo a las fibras",
+        "51 kg/cm²"
+      ],
+      [
+        "Dureza en los lados",
+        "236 kg/cm²"
+      ],
+      [
+        "Tenacidad (resistencia al choque)",
+        "2 kg-m"
+      ]
+    ],
+    "trabajo": [
+      [
+        "Aserrío",
+        "Fácil"
+      ],
+      [
+        "Trabajabilidad",
+        "Buena en condición seca"
+      ],
+      [
+        "Secado",
+        "Moderadamente difícil al aire"
+      ],
+      [
+        "Preservación",
+        "Buena impregnabilidad"
+      ]
+    ],
+    "usos": [
+      [
+        "Aplicaciones",
+        "Cajonería, revestimientos, chapas, embalajes, mueblería y triplay"
+      ]
+    ],
+    "slug": "catahua",
+    "cardScientific": "Hura crepitans L.",
+    "commercial": "Assacú"
+  },
+  {
+    "nombre": "Congona",
+    "descripcion": "Madera de tonalidad clara, identificada como Brosimum alicastrum, con información de trabajabilidad y propiedades de la ficha técnica proporcionada.",
+    "cientifico": "Brosimum alicastrum",
+    "imagen": "congona-material.jpg",
+    "caracteristicas": [
+      [
+        "Nombre comercial internacional",
+        "Sande blanco"
+      ]
+    ],
+    "fisicas": [
+      [
+        "Densidad básica",
+        "0,59 g/cm³"
+      ],
+      [
+        "Contracción tangencial",
+        "7,58 %"
+      ],
+      [
+        "Contracción radial",
+        "4,96 %"
+      ],
+      [
+        "Contracción volumétrica",
+        "12,10 %"
+      ],
+      [
+        "Relación T/R",
+        "1,50"
+      ]
+    ],
+    "mecanicas": [
+      [
+        "Módulo de elasticidad en flexión",
+        "131 000 km/cm3"
+      ],
+      [
+        "Módulo de rotura en flexión",
+        "735 km/cm3"
+      ],
+      [
+        "Compresión paralela (RM)",
+        "342 km/cm3"
+      ],
+      [
+        "Compresión perpendicular (ELP)",
+        "66 km/cm3"
+      ],
+      [
+        "Corte paralelo a las fibras",
+        "84 km/cm3"
+      ],
+      [
+        "Dureza en los lados",
+        "468 km/cm3"
+      ],
+      [
+        "Tenacidad (resistencia al choque)",
+        "3,90 km/cm3"
+      ]
+    ],
+    "trabajo": [
+      [
+        "Cepillado",
+        "Fácil a moderado"
+      ],
+      [
+        "Lijado",
+        "Fácil a moderado"
+      ],
+      [
+        "Torneado",
+        "Fácil a moderado"
+      ],
+      [
+        "Moldurado",
+        "Fácil a moderado"
+      ],
+      [
+        "Acabado",
+        "Fácil a moderado"
+      ],
+      [
+        "Encolado",
+        "Fácil"
+      ],
+      [
+        "Secado",
+        "Fácil"
+      ],
+      [
+        "Aserrado",
+        "Moderado"
+      ],
+      [
+        "Durabilidad natural",
+        "Moderado"
+      ]
+    ],
+    "usos": [],
+    "slug": "congona",
+    "cardScientific": "Brosimum alicastrum Swartz",
+    "commercial": "Sande blanco"
+  },
+  {
+    "nombre": "Cumala (Kumala)",
+    "descripcion": "Madera clara, con grano recto y textura media; se emplea en productos ligeros de carpintería, empaques y revestimientos.",
+    "cientifico": "Virola sebifera Aubl.",
+    "imagen": "cumala-material.jpg",
+    "caracteristicas": [
+      [
+        "Nombre comercial internacional",
+        "Virola"
+      ],
+      [
+        "Color",
+        "Albura beige pálido; duramen amarillo pálido"
+      ],
+      [
+        "Olor",
+        "No distintivo"
+      ],
+      [
+        "Lustre o brillo",
+        "Moderado"
+      ],
+      [
+        "Grano",
+        "Recto"
+      ],
+      [
+        "Textura",
+        "Media"
+      ]
+    ],
+    "fisicas": [
+      [
+        "Densidad básica",
+        "0.45 g/cm³"
+      ],
+      [
+        "Contracción tangencial",
+        "9.87 %"
+      ],
+      [
+        "Contracción radial",
+        "4.45 %"
+      ],
+      [
+        "Contracción volumétrica",
+        "13.40 %"
+      ],
+      [
+        "Relación T/R",
+        "2.40"
+      ]
+    ],
+    "mecanicas": [
+      [
+        "Módulo de elasticidad en flexión",
+        "106,000 kg/cm²"
+      ],
+      [
+        "Módulo de rotura en flexión",
+        "447 kg/cm²"
+      ],
+      [
+        "Compresión paralela (RM)",
+        "185 kg/cm²"
+      ],
+      [
+        "Compresión perpendicular (ELP)",
+        "37 kg/cm²"
+      ],
+      [
+        "Corte paralelo a las fibras",
+        "52 kg/cm²"
+      ],
+      [
+        "Dureza en los lados",
+        "212 kg/cm²"
+      ],
+      [
+        "Tenacidad (resistencia al choque)",
+        "0.90 kg-m"
+      ]
+    ],
+    "trabajo": [],
+    "usos": [
+      [
+        "Aplicaciones",
+        "Cajas, formaletas, guacales, láminas, chapas para interiores y palos de escoba"
+      ]
+    ],
+    "slug": "cumala",
+    "cardScientific": "Virola sebifera Aubl.",
+    "commercial": "Virola"
+  },
+  {
+    "nombre": "Cumaru",
+    "descripcion": "Madera muy dura y pesada, de buena durabilidad y resistencia a la humedad; utilizada en elementos que requieren elevada resistencia.",
+    "cientifico": "Dipteryx odorata / Dipteryx micrantha (por confirmar)",
+    "imagen": "cumaru-material.jpg",
+    "caracteristicas": [
+      [
+        "Nombre comercial internacional",
+        "Brazilian Teak"
+      ]
+    ],
+    "fisicas": [
+      [
+        "Densidad básica",
+        "0.87 g/cm³"
+      ],
+      [
+        "Contracción tangencial",
+        "9.10 %"
+      ],
+      [
+        "Contracción radial",
+        "5.50 %"
+      ],
+      [
+        "Contracción volumétrica",
+        "15.00 %"
+      ],
+      [
+        "Relación T/R",
+        "1.70"
+      ]
+    ],
+    "mecanicas": [
+      [
+        "Módulo de elasticidad en flexión",
+        "153,000 kg/cm²"
+      ],
+      [
+        "Módulo de rotura en flexión",
+        "1,286.00 kg/cm²"
+      ],
+      [
+        "Compresión paralela (RM)",
+        "672.00 kg/cm²"
+      ],
+      [
+        "Compresión perpendicular (ELP)",
+        "150.00 kg/cm²"
+      ],
+      [
+        "Corte paralelo a las fibras",
+        "145.00 kg/cm²"
+      ],
+      [
+        "Dureza en los lados",
+        "1,353.00 kg/cm²"
+      ],
+      [
+        "Tenacidad (resistencia al choque)",
+        "6.20 kg-m"
+      ]
+    ],
+    "trabajo": [],
+    "usos": [
+      [
+        "Aplicaciones",
+        "Parquet, vigas, puntales, mangos de herramientas, postes y chapas decorativas"
+      ]
+    ],
+    "slug": "cumaru",
+    "cardScientific": "Dipteryx odorata / Dipteryx micrantha (por confirmar)",
+    "commercial": "Brazilian Teak"
+  },
+  {
+    "nombre": "Moena amarilla",
+    "descripcion": "Madera seca de color amarillo dorado, con franjas claras y oscuras; grano entrecruzado y veteado en bandas alternas.",
+    "cientifico": "Aniba amazonica Meisn.",
+    "imagen": "moena-amarilla-material.jpg",
+    "caracteristicas": [
+      [
+        "Nombre comercial internacional",
+        "Aniba spp."
+      ],
+      [
+        "Color",
+        "Amarillo dorado"
+      ],
+      [
+        "Grano",
+        "Entrecruzado"
+      ],
+      [
+        "Veteado",
+        "Bandas alternas visibles en los cortes de la madera"
+      ]
+    ],
+    "fisicas": [
+      [
+        "Densidad básica",
+        "0.56 g/cm³"
+      ],
+      [
+        "Contracción tangencial",
+        "9 %"
+      ],
+      [
+        "Contracción radial",
+        "4.3 %"
+      ],
+      [
+        "Relación T/R",
+        "2.10"
+      ]
+    ],
+    "mecanicas": [
+      [
+        "Módulo de elasticidad en flexión",
+        "130,000 kg/cm²"
+      ],
+      [
+        "Módulo de rotura en flexión",
+        "699 kg/cm²"
+      ],
+      [
+        "Compresión paralela (RM)",
+        "278 kg/cm²"
+      ],
+      [
+        "Compresión perpendicular (ELP)",
+        "37 kg/cm²"
+      ],
+      [
+        "Corte paralelo a las fibras",
+        "87 kg/cm²"
+      ],
+      [
+        "Dureza en los lados",
+        "430 kg/cm²"
+      ],
+      [
+        "Tenacidad (resistencia al choque)",
+        "2.0 kg-m"
+      ]
+    ],
+    "trabajo": [],
+    "usos": [
+      [
+        "Aplicaciones",
+        "Carpintería, pisos machihembrados, estructuras de vivienda, chapas decorativas y parihuelas"
+      ]
+    ],
+    "slug": "moena-amarilla",
+    "cardScientific": "Aniba amazonica Meisn.",
+    "commercial": "Aniba spp."
+  },
+  {
+    "nombre": "Moena rosada",
+    "descripcion": "Madera de tonalidad blanquecina, grano derecho, textura media y veteado ligeramente jaspeado.",
+    "cientifico": "Ocotea bofo Kunth",
+    "imagen": "moena-rosada-material.jpg",
+    "caracteristicas": [
+      [
+        "Nombre comercial internacional",
+        "Laurel / Lauro"
+      ],
+      [
+        "Color",
+        "Albura y duramen poco diferenciados, de tonalidad blanquecina"
+      ],
+      [
+        "Grano",
+        "Derecho"
+      ],
+      [
+        "Textura",
+        "Media"
+      ],
+      [
+        "Veteado",
+        "Ligeramente jaspeado"
+      ],
+      [
+        "Brillo",
+        "Sin brillo apreciable"
+      ]
+    ],
+    "fisicas": [
+      [
+        "Densidad básica",
+        "0,41 g/cm³"
+      ],
+      [
+        "Densidad verde",
+        "0,58 g/cm³"
+      ],
+      [
+        "Densidad anhidra",
+        "0,46 g/cm³"
+      ],
+      [
+        "Contracción radial",
+        "3,60 %"
+      ],
+      [
+        "Contracción tangencial",
+        "7,11 %"
+      ],
+      [
+        "Contracción volumétrica",
+        "10,15 %"
+      ]
+    ],
+    "mecanicas": [
+      [
+        "Módulo de elasticidad en flexión (condición verde)",
+        "101.500 kgf/cm²"
+      ],
+      [
+        "Módulo de rotura en flexión (condición verde)",
+        "514 kgf/cm²"
+      ],
+      [
+        "Límite proporcional en flexión",
+        "243,8 kgf/cm²"
+      ],
+      [
+        "Resistencia máxima a compresión paralela",
+        "266 kgf/cm²"
+      ],
+      [
+        "Límite proporcional a compresión paralela",
+        "175,2 kgf/cm²"
+      ],
+      [
+        "Compresión perpendicular (ELP)",
+        "29,8 kgf/cm²"
+      ],
+      [
+        "Cizallamiento paralelo al grano",
+        "68,1 kgf/cm²"
+      ],
+      [
+        "Dureza en los lados",
+        "280,1 kgf"
+      ],
+      [
+        "Dureza en los extremos",
+        "265,2 kgf"
+      ],
+      [
+        "Tenacidad",
+        "1,39 kgf·m"
+      ]
+    ],
+    "trabajo": [
+      [
+        "Cepillado",
+        "Bueno"
+      ],
+      [
+        "Moldurado longitudinal",
+        "Bueno"
+      ],
+      [
+        "Taladrado",
+        "Bueno"
+      ],
+      [
+        "Torneado",
+        "Bueno"
+      ],
+      [
+        "Lijado",
+        "Bueno"
+      ]
+    ],
+    "usos": [
+      [
+        "Carpintería",
+        "Puertas, ventanas, marcos y zócalos"
+      ],
+      [
+        "Mobiliario",
+        "Muebles de línea recta y mobiliario general"
+      ],
+      [
+        "Revestimientos",
+        "Machihembrados, mamparas y tabiquería"
+      ],
+      [
+        "Otras aplicaciones",
+        "Juguetería, embarcaciones y láminas no decorativas"
+      ]
+    ],
+    "slug": "moena-rosada",
+    "cardScientific": "Ocotea bofo Kunth",
+    "commercial": "Laurel / Lauro"
+  },
+  {
+    "nombre": "Nogal",
+    "descripcion": "Nogal andino (Juglans neotropica Diels). Propiedades mecánicas aproximadas tomadas de la tabla comparativa entregada por la empresa; pendientes de validación con una ficha técnica primaria de esta especie. No corresponden al nogal americano (Juglans nigra).",
+    "cientifico": "Juglans neotropica Diels",
+    "imagen": "nogal-material.jpg",
+    "caracteristicas": [
+      [
+        "Nombre comercial internacional",
+        "Tropical walnut"
+      ]
+    ],
+    "fisicas": [],
+    "mecanicas": [
+      [
+        "Resistencia a flexión estática",
+        "≈ 86 MPa"
+      ],
+      [
+        "Módulo de elasticidad (MOE)",
+        "≈ 9 400 MPa"
+      ],
+      [
+        "Compresión paralela a las fibras",
+        "≈ 43 MPa"
+      ],
+      [
+        "Dureza Janka (lado/tangencial)",
+        "≈ 4 200 N"
+      ],
+      [
+        "Cizallamiento / cortante",
+        "≈ 9,5 MPa"
+      ]
+    ],
+    "trabajo": [],
+    "usos": [],
+    "slug": "nogal",
+    "cardScientific": "Juglans neotropica Diels",
+    "commercial": "Tropical walnut"
+  },
+  {
+    "nombre": "Requia",
+    "descripcion": "Árbol de hasta 25 m de altura y 90 cm de diámetro; tronco recto con pequeñas aletas y corteza áspera de color gris pardo.",
+    "cientifico": "Guarea guidonia",
+    "imagen": "requia-material.jpg",
+    "caracteristicas": [
+      [
+        "Nombre comercial internacional",
+        "Trompillo"
+      ]
+    ],
+    "fisicas": [
+      [
+        "Densidad básica",
+        "0.60 g/cm³"
+      ],
+      [
+        "Contracción tangencial",
+        "10.14 %"
+      ],
+      [
+        "Contracción radial",
+        "5.59 %"
+      ],
+      [
+        "Contracción volumétrica",
+        "14.90 %"
+      ],
+      [
+        "Relación T/R",
+        "1.81"
+      ]
+    ],
+    "mecanicas": [
+      [
+        "Módulo de elasticidad en flexión",
+        "154,000 kg/cm²"
+      ],
+      [
+        "Módulo de rotura en flexión",
+        "750.00 kg/cm²"
+      ],
+      [
+        "Compresión paralela (RM)",
+        "384.00 kg/cm²"
+      ],
+      [
+        "Compresión perpendicular (ELP)",
+        "67.00 kg/cm²"
+      ],
+      [
+        "Corte paralelo a las fibras",
+        "93.00 kg/cm²"
+      ],
+      [
+        "Dureza en los lados",
+        "579.00 kg/cm²"
+      ],
+      [
+        "Tenacidad (resistencia al choque)",
+        "3.60 kg-m"
+      ]
+    ],
+    "trabajo": [],
+    "usos": [],
+    "slug": "requia",
+    "cardScientific": "Guarea guidonia",
+    "commercial": "Trompillo"
+  },
+  {
+    "nombre": "Tahuarí",
+    "descripcion": "Madera muy densa, de duramen marrón amarillento a marrón oliva oscuro, veta entrecruzada y elevada durabilidad natural.",
+    "cientifico": "Tabebuia serratifolia (sin. Handroanthus serratifolius)",
+    "imagen": "tahuari-material.jpg",
+    "caracteristicas": [
+      [
+        "Nombre comercial internacional",
+        "Ipé"
+      ],
+      [
+        "Color del duramen",
+        "Marrón amarillento a marrón oliva oscuro"
+      ],
+      [
+        "Textura",
+        "Fina a media"
+      ],
+      [
+        "Grano",
+        "Frecuentemente entrecruzado"
+      ],
+      [
+        "Brillo",
+        "Moderado"
+      ],
+      [
+        "Durabilidad natural",
+        "Alta resistencia a hongos e insectos"
+      ]
+    ],
+    "fisicas": [
+      [
+        "Densidad básica",
+        "0,95 g/cm³"
+      ],
+      [
+        "Densidad al 12 % de humedad",
+        "1,12 g/cm³"
+      ],
+      [
+        "Contracción tangencial total",
+        "8,4 %"
+      ],
+      [
+        "Contracción radial total",
+        "6,6 %"
+      ],
+      [
+        "Relación T/R",
+        "1,3"
+      ]
+    ],
+    "mecanicas": [
+      [
+        "Módulo de rotura en flexión (12 % de humedad)",
+        "1 984 kgf/cm²"
+      ],
+      [
+        "Módulo de elasticidad en flexión (12 % de humedad)",
+        "215 600 kgf/cm²"
+      ],
+      [
+        "Compresión paralela (12 % de humedad)",
+        "933 kgf/cm²"
+      ],
+      [
+        "Compresión perpendicular (12 % de humedad)",
+        "205 kgf/cm²"
+      ],
+      [
+        "Cizallamiento radial (12 % de humedad)",
+        "157 kgf/cm²"
+      ],
+      [
+        "Dureza Janka lateral (12 % de humedad)",
+        "1 664 kgf"
+      ]
+    ],
+    "trabajo": [
+      [
+        "Aserrado",
+        "Moderadamente difícil"
+      ],
+      [
+        "Secado al aire",
+        "Moderadamente difícil; puede presentar deformaciones"
+      ],
+      [
+        "Impregnación",
+        "Muy difícil"
+      ]
+    ],
+    "usos": [],
+    "slug": "tahuari",
+    "cardScientific": "Tabebuia serratifolia",
+    "commercial": "Ipé"
+  }
+]

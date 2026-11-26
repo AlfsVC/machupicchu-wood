@@ -1,0 +1,225 @@
+{
+  "catalogo/anacaspi-material.jpg": {
+    "src": "/images/catalogo/anacaspi-material.webp",
+    "width": 780,
+    "height": 350
+  },
+  "catalogo/cachimbo-material.jpg": {
+    "src": "/images/catalogo/cachimbo-material.webp",
+    "width": 780,
+    "height": 350
+  },
+  "catalogo/catahua-material.jpg": {
+    "src": "/images/catalogo/catahua-material.webp",
+    "width": 780,
+    "height": 350
+  },
+  "catalogo/congona-material.jpg": {
+    "src": "/images/catalogo/congona-material.webp",
+    "width": 780,
+    "height": 350
+  },
+  "catalogo/cumala-material.jpg": {
+    "src": "/images/catalogo/cumala-material.webp",
+    "width": 780,
+    "height": 350
+  },
+  "catalogo/cumaru-material.jpg": {
+    "src": "/images/catalogo/cumaru-material.webp",
+    "width": 780,
+    "height": 350
+  },
+  "catalogo/moena-amarilla-material.jpg": {
+    "src": "/images/catalogo/moena-amarilla-material.webp",
+    "width": 780,
+    "height": 350
+  },
+  "catalogo/moena-rosada-material.jpg": {
+    "src": "/images/catalogo/moena-rosada-material.webp",
+    "width": 1280,
+    "height": 737,
+    "srcset": "/images/catalogo/moena-rosada-material-720.webp 720w, /images/catalogo/moena-rosada-material.webp 1280w"
+  },
+  "catalogo/nogal-material.jpg": {
+    "src": "/images/catalogo/nogal-material.webp",
+    "width": 780,
+    "height": 350
+  },
+  "catalogo/requia-material.jpg": {
+    "src": "/images/catalogo/requia-material.webp",
+    "width": 780,
+    "height": 350
+  },
+  "catalogo/tahuari-material.jpg": {
+    "src": "/images/catalogo/tahuari-material.webp",
+    "width": 1200,
+    "height": 900,
+    "srcset": "/images/catalogo/tahuari-material-720.webp 720w, /images/catalogo/tahuari-material.webp 1200w"
+  },
+  "logo/logo-horizontal.png": {
+    "src": "/images/logo/logo-horizontal.png",
+    "width": 740,
+    "height": 317
+  },
+  "nosotros/02_Camion_troncos_mejorada_2x.jpg": {
+    "src": "/images/nosotros/02_Camion_troncos_mejorada_2x.webp",
+    "width": 1280,
+    "height": 720
+  },
+  "nosotros/03_Camion_Volvo_mejorada_2x.jpg": {
+    "src": "/images/nosotros/03_Camion_Volvo_mejorada_2x.webp",
+    "width": 1280,
+    "height": 720
+  },
+  "nosotros/05_Fiesta_comunidad_mejorada_2x.jpg": {
+    "src": "/images/nosotros/05_Fiesta_comunidad_mejorada_2x.webp",
+    "width": 1280,
+    "height": 960
+  },
+  "nosotros/banner-nosotros.png": {
+    "src": "/images/nosotros/banner-nosotros.webp",
+    "width": 1280,
+    "height": 607
+  },
+  "nosotros/comunidad-reunion.jpg": {
+    "src": "/images/nosotros/comunidad-reunion.webp",
+    "width": 567,
+    "height": 262
+  },
+  "nosotros/equipo-capacitacion-forestal.jpg": {
+    "src": "/images/nosotros/equipo-capacitacion-forestal.webp",
+    "width": 1280,
+    "height": 720
+  },
+  "operaciones/banner-forestal.png": {
+    "src": "/images/operaciones/banner-forestal.webp",
+    "width": 1600,
+    "height": 900
+  },
+  "operaciones/carga-rollizos.jpg": {
+    "src": "/images/operaciones/carga-rollizos.webp",
+    "width": 1280,
+    "height": 720
+  },
+  "operaciones/trabajo-forestal-1.jpg": {
+    "src": "/images/operaciones/trabajo-forestal-1.webp",
+    "width": 554,
+    "height": 415
+  },
+  "operaciones/transporte-madera-aserrada.jpg": {
+    "src": "/images/operaciones/transporte-madera-aserrada.webp",
+    "width": 1280,
+    "height": 720
+  },
+  "operaciones/transporte-rollizos.jpg": {
+    "src": "/images/operaciones/transporte-rollizos.webp",
+    "width": 827,
+    "height": 1100
+  },
+  "productos/jaba1.png": {
+    "src": "/images/productos/jaba1.webp",
+    "width": 632,
+    "height": 505
+  },
+  "productos/jaba2.jpg": {
+    "src": "/images/productos/jaba2.webp",
+    "width": 666,
+    "height": 444
+  },
+  "productos/jaba3.png": {
+    "src": "/images/productos/jaba3.webp",
+    "width": 699,
+    "height": 466
+  },
+  "productos/liston.png": {
+    "src": "/images/productos/liston.webp",
+    "width": 750,
+    "height": 465
+  },
+  "productos/parihuela-1.jpg": {
+    "src": "/images/productos/parihuela-1.webp",
+    "width": 284,
+    "height": 246
+  },
+  "productos/parihuela-2.jpg": {
+    "src": "/images/productos/parihuela-2.webp",
+    "width": 284,
+    "height": 246
+  },
+  "productos/parihuela-3.jpg": {
+    "src": "/images/productos/parihuela-3.webp",
+    "width": 284,
+    "height": 246
+  },
+  "productos/parihuela-4.jpg": {
+    "src": "/images/productos/parihuela-4.webp",
+    "width": 284,
+    "height": 246
+  },
+  "productos/parihuela-5.jpg": {
+    "src": "/images/productos/parihuela-5.webp",
+    "width": 272,
+    "height": 208
+  },
+  "productos/tabla1.png": {
+    "src": "/images/productos/tabla1.webp",
+    "width": 438,
+    "height": 346
+  },
+  "productos/tabla2.jpg": {
+    "src": "/images/productos/tabla2.webp",
+    "width": 348,
+    "height": 349
+  },
+  "rsc/carreteras/ruta_1.jpeg": {
+    "src": "/images/rsc/carreteras/ruta_1.webp",
+    "width": 1280,
+    "height": 720
+  },
+  "rsc/carreteras/ruta_1_portada.jpg": {
+    "src": "/images/rsc/carreteras/ruta_1_portada.webp",
+    "width": 960,
+    "height": 536
+  },
+  "rsc/carreteras/ruta_1_resumen.mp4": {
+    "src": "/media/rsc/carreteras/ruta_1_resumen.mp4"
+  },
+  "rsc/carreteras/ruta_2.jpeg": {
+    "src": "/images/rsc/carreteras/ruta_2.webp",
+    "width": 1280,
+    "height": 720
+  },
+  "rsc/carreteras/ruta_2_portada.jpg": {
+    "src": "/images/rsc/carreteras/ruta_2_portada.webp",
+    "width": 960,
+    "height": 536
+  },
+  "rsc/carreteras/ruta_2_resumen.mp4": {
+    "src": "/media/rsc/carreteras/ruta_2_resumen.mp4"
+  },
+  "rsc/carreteras/ruta_3.jpeg": {
+    "src": "/images/rsc/carreteras/ruta_3.webp",
+    "width": 1280,
+    "height": 720
+  },
+  "rsc/carreteras/ruta_4.jpeg": {
+    "src": "/images/rsc/carreteras/ruta_4.webp",
+    "width": 1280,
+    "height": 720
+  },
+  "rsc/carreteras/ruta_5.jpeg": {
+    "src": "/images/rsc/carreteras/ruta_5.webp",
+    "width": 1280,
+    "height": 720
+  },
+  "rsc/encuentro-comunidades.jpeg": {
+    "src": "/images/rsc/encuentro-comunidades.webp",
+    "width": 1280,
+    "height": 960
+  },
+  "rsc/fondo-hojas.png": {
+    "src": "/images/rsc/fondo-hojas.webp",
+    "width": 1280,
+    "height": 446
+  }
+}

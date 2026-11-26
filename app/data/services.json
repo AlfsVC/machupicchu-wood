@@ -1,0 +1,29 @@
+{
+  "intro": "Brindamos servicios relacionados con el procesamiento y transporte de madera, adaptados a los requerimientos de nuestros clientes.",
+  "items": [
+    {
+      "id": "aserrio",
+      "title": "Aserrío de madera",
+      "body": "Servicio de aserrío de madera según las dimensiones y especificaciones solicitadas por el cliente, utilizando madera procedente de títulos habilitantes autorizados."
+    },
+    {
+      "id": "transporte",
+      "title": "Transporte de madera rolliza",
+      "body": "Servicio de transporte de madera rolliza para operaciones del sector forestal, de acuerdo con los requerimientos de cada operación."
+    }
+  ],
+  "images": [
+    {
+      "src": "operaciones/transporte-rollizos.jpg",
+      "alt": "Camión transportando madera aserrada"
+    },
+    {
+      "src": "operaciones/transporte-madera-aserrada.jpg",
+      "alt": "Camión con carga de madera aserrada"
+    },
+    {
+      "src": "operaciones/carga-rollizos.jpg",
+      "alt": "Transporte de madera rolliza en operación forestal"
+    }
+  ]
+}

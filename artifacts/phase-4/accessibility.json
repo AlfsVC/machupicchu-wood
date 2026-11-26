@@ -1,0 +1,164 @@
+[
+  {
+    "label": "/",
+    "version": "4.14.1",
+    "passes": 21,
+    "review": [
+      "color-contrast"
+    ],
+    "violations": []
+  },
+  {
+    "label": "/nosotros/",
+    "version": "4.14.1",
+    "passes": 19,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/productos/",
+    "version": "4.14.1",
+    "passes": 25,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/servicios/",
+    "version": "4.14.1",
+    "passes": 19,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/",
+    "version": "4.14.1",
+    "passes": 27,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/responsabilidad-social/",
+    "version": "4.14.1",
+    "passes": 20,
+    "review": [
+      "video-caption"
+    ],
+    "violations": []
+  },
+  {
+    "label": "/contacto/",
+    "version": "4.14.1",
+    "passes": 23,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/anacaspi/",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/cachimbo/",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/catahua/",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/congona/",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/cumala/",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/cumaru/",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/moena-amarilla/",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/moena-rosada/",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/nogal/",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/requia/",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/tahuari/",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "menu-open",
+    "version": "4.14.1",
+    "passes": 21,
+    "review": [
+      "color-contrast"
+    ],
+    "violations": []
+  },
+  {
+    "label": "commercial-panel-open",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [
+      "color-contrast"
+    ],
+    "violations": []
+  },
+  {
+    "label": "product-dialog-open",
+    "version": "4.14.1",
+    "passes": 21,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "quotation-errors",
+    "version": "4.14.1",
+    "passes": 26,
+    "review": [],
+    "violations": []
+  }
+]

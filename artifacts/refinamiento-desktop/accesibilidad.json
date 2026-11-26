@@ -1,0 +1,168 @@
+[
+  {
+    "label": "/",
+    "version": "4.14.1",
+    "passes": 21,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/nosotros",
+    "version": "4.14.1",
+    "passes": 19,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/productos",
+    "version": "4.14.1",
+    "passes": 25,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/servicios",
+    "version": "4.14.1",
+    "passes": 19,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo",
+    "version": "4.14.1",
+    "passes": 27,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/responsabilidad-social",
+    "version": "4.14.1",
+    "passes": 20,
+    "review": [
+      "video-caption"
+    ],
+    "violations": []
+  },
+  {
+    "label": "/contacto",
+    "version": "4.14.1",
+    "passes": 25,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/anacaspi",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/cachimbo",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/catahua",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/congona",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/cumala",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/cumaru",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/moena-amarilla",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/moena-rosada",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/nogal",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/requia",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "/catalogo/tahuari",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "panel-whatsapp",
+    "version": "4.14.1",
+    "passes": 22,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "dialogo-historia",
+    "version": "4.14.1",
+    "passes": 15,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "dialogo-producto",
+    "version": "4.14.1",
+    "passes": 20,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "errores-cotizacion",
+    "version": "4.14.1",
+    "passes": 28,
+    "review": [],
+    "violations": []
+  },
+  {
+    "label": "galeria-rsc",
+    "version": "4.14.1",
+    "passes": 20,
+    "review": [
+      "color-contrast",
+      "video-caption"
+    ],
+    "violations": []
+  }
+]

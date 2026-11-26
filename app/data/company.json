@@ -1,0 +1,36 @@
+{
+  "intro": [
+    "Somos una empresa competente y comprometida con la excelencia en el sector de la extracción forestal, respaldada por una sólida estructura organizacional que nos permite contribuir significativamente al desarrollo sostenible del país.",
+    "Desarrollamos nuestras operaciones bajo una política integrada de gestión de calidad, seguridad, salud ocupacional y protección del medio ambiente, promoviendo la mejora continua, la eficiencia operativa y el cumplimiento de la normativa vigente, con el propósito de garantizar un servicio seguro, responsable y de calidad."
+  ],
+  "history": "Machu Picchu Wood Perú S.A.C. inició sus actividades en agosto de 2010, ofreciendo productos de alta calidad en el sector forestal. Desde sus inicios, mantiene relaciones de cooperación con comunidades nativas de la selva central y amazónica, especialmente con las comunidades asháninkas.",
+  "historyFull": [
+    "MACHU PICCHU WOOD PERÚ S.A.C. inició sus actividades en agosto de 2010 con el compromiso de ofrecer productos de alta calidad en el sector forestal. Desde sus inicios, reconoce a las comunidades nativas de la selva central y amazónica, especialmente a las comunidades asháninkas, como socios estratégicos fundamentales para el desarrollo de sus operaciones y el crecimiento sostenible de la empresa.",
+    "En este marco, mantiene una relación de cooperación y trabajo conjunto con dichas comunidades, promoviendo iniciativas orientadas al desarrollo de infraestructura, la mejora de las comunicaciones y el acceso a servicios de salud. Asimismo, fomenta la implementación de buenas prácticas forestales y la conservación del medio ambiente, impulsando el aprovechamiento responsable de los recursos naturales y fortaleciendo las relaciones con las comunidades sobre la base del respeto mutuo, la colaboración y el compromiso con el desarrollo sostenible."
+  ],
+  "mission": "Somos una empresa del sector forestal comprometida con brindar productos y servicios de alta calidad, actuando con responsabilidad social y respeto por el medio ambiente. Promovemos el uso racional y sostenible de los recursos naturales, contribuimos al desarrollo de las comunidades y generamos valor para nuestros clientes y la sociedad mediante operaciones eficientes, responsables y orientadas a la mejora continua.",
+  "vision": "Ser una empresa líder en la exportación de madera de alta calidad y productos derivados, con presencia y proyección en los mercados internacionales. Nos proyectamos como una organización reconocida por la excelencia de nuestros productos, la satisfacción de nuestros clientes y la calidad de nuestros servicios, respaldada por un equipo humano innovador y comprometido con la mejora continua, la sostenibilidad y el crecimiento competitivo de la empresa.",
+  "training": "Fortalecemos nuestras capacidades a través de actividades técnicas, capacitación y compromiso permanente con la seguridad y la mejora continua.",
+  "historyImages": [
+    {
+      "src": "nosotros/05_Fiesta_comunidad_mejorada_2x.jpg",
+      "alt": "Actividad con las comunidades"
+    },
+    {
+      "src": "nosotros/02_Camion_troncos_mejorada_2x.jpg",
+      "alt": "Camión transportando troncos de madera"
+    },
+    {
+      "src": "nosotros/03_Camion_Volvo_mejorada_2x.jpg",
+      "alt": "Camión Volvo utilizado en operaciones forestales"
+    },
+    {
+      "src": "nosotros/comunidad-reunion.jpg",
+      "alt": "Reunión con integrantes de una comunidad nativa"
+    },
+    {
+      "src": "rsc/encuentro-comunidades.jpeg",
+      "alt": "Representantes de comunidades nativas en una actividad institucional"
+    }
+  ]
+}
