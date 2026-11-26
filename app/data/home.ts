@@ -1,7 +1,7 @@
 export const home = {
   category: 'Sector forestal · Perú',
-  heading: 'Madera dimensionada,',
-  emphasis: 'aserrío y transporte',
+  heading: 'Madera responsable para',
+  emphasis: 'un futuro más sostenible',
   intro: 'Productos y servicios forestales con compromiso hacia las comunidades y el medio ambiente.',
   since: 'Desde 2010',
   company: 'Ofrecemos productos de madera, aserrío según las especificaciones del cliente y transporte de madera rolliza.',
