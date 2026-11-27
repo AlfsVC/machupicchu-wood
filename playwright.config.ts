@@ -7,6 +7,7 @@ export default defineConfig({
   webServer: process.env.PLAYWRIGHT_BASE_URL ? undefined : {
     command: 'pnpm dev --host 127.0.0.1 --port 3400',
     url: 'http://127.0.0.1:3400/',
+    env: { NUXT_PUBLIC_GESTION_CONTENIDO: 'false' },
     reuseExistingServer: !process.env.CI,
     timeout: 120_000,
   },

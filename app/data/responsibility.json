@@ -2,46 +2,72 @@
   "intro": "Reafirmamos nuestro compromiso social mediante la cooperación y el trabajo conjunto con comunidades nativas de la selva central y amazónica del Perú, especialmente las comunidades asháninkas.",
   "sections": [
     {
+      "ambito": "carreteras",
       "title": "Habilitación de carreteras",
       "body": "En Machu Picchu Wood Perú S.A.C. reconocemos la importancia de contar con vías de acceso que faciliten la conexión entre las comunidades y su entorno. Por ello, participamos en actividades de habilitación y mejoramiento de carreteras, contribuyendo a facilitar el tránsito y la comunicación en las zonas donde desarrollamos nuestras operaciones."
     },
     {
+      "ambito": "socios",
       "title": "Socios estratégicos",
       "body": "Las comunidades nativas son aliados fundamentales en el desarrollo de nuestras actividades. Promovemos relaciones basadas en el respeto, la confianza y la cooperación, reconociendo su participación y sus conocimientos como elementos importantes para construir vínculos duraderos y fomentar el desarrollo conjunto."
     },
     {
+      "ambito": "espacios",
       "title": "Espacios recreativos",
       "body": "Valoramos los espacios de encuentro y convivencia como parte del fortalecimiento de los vínculos comunitarios. A través de nuestra relación con las comunidades nativas, reconocemos la importancia de promover actividades que favorezcan la integración, el intercambio cultural y la participación de sus integrantes."
     }
   ],
   "images": [
     {
+      "ambito": "carreteras",
       "src": "rsc/carreteras/ruta_5.jpeg",
       "alt": "Habilitación de carreteras en zona de operación"
     },
     {
+      "ambito": "carreteras",
       "src": "rsc/carreteras/ruta_3.jpeg",
       "alt": "Vía de acceso en zona forestal"
     },
     {
+      "ambito": "carreteras",
       "src": "rsc/carreteras/ruta_2.jpeg",
       "alt": "Camino de acceso en zona forestal"
     },
     {
+      "ambito": "carreteras",
       "src": "rsc/carreteras/ruta_4.jpeg",
       "alt": "Carretera en zona forestal"
     },
     {
+      "ambito": "carreteras",
       "src": "rsc/carreteras/ruta_1.jpeg",
       "alt": "Ruta de acceso forestal"
     },
     {
+      "ambito": "socios",
       "src": "rsc/encuentro-comunidades.jpeg",
       "alt": "Representantes de comunidades nativas"
     },
     {
+      "ambito": "espacios",
       "src": "nosotros/comunidad-reunion.jpg",
       "alt": "Encuentro de integrantes de una comunidad nativa"
+    }
+  ],
+  "videos": [
+    {
+      "ambito": "carreteras",
+      "archivo": "ruta_1_resumen",
+      "titulo": "Video de habilitación de carreteras",
+      "src": "rsc/carreteras/ruta_1_resumen.mp4",
+      "poster": "rsc/carreteras/ruta_1_portada.jpg"
+    },
+    {
+      "ambito": "carreteras",
+      "archivo": "ruta_2_resumen",
+      "titulo": "Segundo video de habilitación de carreteras",
+      "src": "rsc/carreteras/ruta_2_resumen.mp4",
+      "poster": "rsc/carreteras/ruta_2_portada.jpg"
     }
   ]
 }

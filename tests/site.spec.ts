@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test'
 import species from '../app/data/species.json' with { type: 'json' }
+import company from '../app/data/company.json' with { type: 'json' }
 import assets from '../app/data/assets.json' with { type: 'json' }
 import { navigation, pagePaths, siteOrigin } from '../app/data/navigation'
 import { products } from '../app/data/products'
@@ -90,8 +91,13 @@ test('catalogue finds species by accent-insensitive and scientific queries and r
   await expect(page.getByRole('article')).toHaveCount(1)
   await page.getByRole('link', { name: 'Ver ficha técnica de Tahuarí' }).click()
   await expect(page.getByRole('heading', { name: 'Tahuarí', exact: true })).toBeVisible()
-  await page.getByText('Propiedades mecánicas', { exact: true }).click()
-  await expect(page.getByText('1 984 kgf/cm²')).toBeVisible()
+  const mechanics = page.locator('summary').filter({ hasText: 'Propiedades mecánicas' })
+  const resistance = page.getByText('1 984 kgf/cm²')
+  await expect(resistance).toBeVisible()
+  await mechanics.press('Enter')
+  await expect(resistance).toBeHidden()
+  await mechanics.press('Space')
+  await expect(resistance).toBeVisible()
   await page.getByRole('navigation', { name: 'Ruta de navegación' }).getByRole('link', { name: 'Catálogo forestal' }).click()
   await expect(search).toHaveValue('  IPE  ')
   await search.fill('Dipteryx')
@@ -151,19 +157,32 @@ test('filters products and opens a keyboard-dismissable product gallery', async 
 test('company history, social evidence and mobile navigation remain available', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/nosotros/')
-  await page.getByRole('button', { name: 'Conocer nuestra historia' }).click()
-  const history = page.getByRole('dialog', { name: 'Nuestra historia' })
-  await expect(history.locator('img')).toHaveCount(5)
-  await history.getByRole('button', { name: 'Cerrar historia' }).click()
+  const historyLink = page.getByRole('link', { name: 'Conocer nuestra historia' })
+  await historyLink.press('Enter')
+  await expect(page).toHaveURL(/#nuestra-historia$/)
+  const history = page.getByRole('region', { name: 'Nuestra historia' })
+  await expect(history.getByRole('heading', { name: 'Nuestra historia' })).toBeFocused()
+  await expect(history.locator('.nosotros-prosa p')).toHaveText(company.historyFull)
+  await expect(page.getByRole('article', { name: 'Misión' }).locator('p')).toHaveText(company.mission)
+  await expect(page.getByRole('article', { name: 'Visión' }).locator('p')).toHaveText(company.vision)
+  const photos = history.getByRole('button', { name: /^Ampliar foto:/ })
+  await expect(photos).toHaveCount(5)
+  const firstPhoto = photos.first()
+  await firstPhoto.press('Enter')
+  const viewer = page.getByRole('dialog', { name: 'Fotografías de nuestra historia' })
+  await expect(viewer.getByRole('button', { name: 'Cerrar visor' })).toBeFocused()
+  await page.keyboard.press('ArrowRight')
+  await expect(viewer.getByRole('status')).toContainText('2 de 5')
+  await page.keyboard.press('Escape')
+  await expect(viewer).toBeHidden()
+  await expect(firstPhoto).toBeFocused()
   await page.getByRole('button', { name: 'Abrir menú' }).click()
   const rsc = page.getByRole('navigation', { name: 'Navegación principal' }).getByRole('link', { name: 'Responsabilidad social' })
   await rsc.focus()
   await page.keyboard.press('Enter')
   await expect(page.getByRole('button', { name: 'Abrir menú' })).toHaveAttribute('aria-expanded', 'false')
   await expect(page.locator('#main-content')).toBeFocused()
-  await page.getByText('Ver más fotografías y videos').click()
-  await expect(page.locator('video')).toHaveCount(2)
-  await expect(page.locator('details[open] img')).toHaveCount(4)
+  await expect(page.getByRole('region', { name: 'Galería de Habilitación de carreteras' })).toBeVisible()
 })
 
 test('short product dialogs keep the close and quotation controls visible while details scroll', async ({ page }) => {
@@ -583,15 +602,24 @@ test('contact embeds the published location beneath the direct channels on deskt
   }
 })
 
-test('both road videos begin paused and can be played after opening the gallery', async ({ page }) => {
+test('both road videos load only after an explicit play action', async ({ page }) => {
   await page.goto('/responsabilidad-social/')
-  await page.getByText('Ver más fotografías y videos').click()
-  for (const video of await page.locator('video').all()) {
-    expect(await video.evaluate(element => element.paused)).toBe(true)
-    await video.evaluate(async element => { await element.play() })
+  const gallery = page.getByRole('region', { name: 'Galería de Habilitación de carreteras' })
+  const videos = gallery.getByRole('button', { name: /^Seleccionar video / })
+  await expect(videos).toHaveCount(2)
+  await expect(gallery.locator('video')).toHaveCount(0)
+
+  for (const choice of await videos.all()) {
+    await choice.click()
+    await expect(gallery.locator('video')).toHaveCount(0)
+    await expect(gallery.getByRole('button', { name: 'Reproducir video' }).locator('img')).toHaveAttribute('src', /_portada\.webp$/)
+    await gallery.getByRole('button', { name: 'Reproducir video' }).click()
+    const video = gallery.locator('video')
+    await expect(video).toHaveCount(1)
     await expect.poll(() => video.evaluate(element => element.currentTime)).toBeGreaterThan(0)
-    expect(await video.evaluate(element => element.videoWidth)).toBeGreaterThan(0)
-    await video.evaluate(element => element.pause())
+    await expect.poll(() => video.evaluate(element => element.videoWidth)).toBeGreaterThan(0)
+    await gallery.getByRole('button', { name: /^Seleccionar foto / }).first().click()
+    await expect(gallery.locator('video')).toHaveCount(0)
   }
 })
 

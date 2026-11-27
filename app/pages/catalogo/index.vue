@@ -1,7 +1,17 @@
 <script setup lang="ts">
 import { ArrowRight, Search } from '@lucide/vue'
-import species from '~/data/species.json'
+import fichasIniciales from '~/data/species.json'
+import type { Especie } from '~/types/gestion'
+import { rutaArchivo } from '~/utils/gestion'
 import { media, searchable } from '~/utils/media'
+
+const publicado = await useContenidoPublicado<Especie[]>('especies/publicados', [])
+const species = useRuntimeConfig().public.gestionContenido
+  ? publicado.map(item => ({
+    slug: item.slug, nombre: item.nombre, cardScientific: item.cientifico, commercial: item.comercial,
+    imagen: item.archivos[0] ? { src: rutaArchivo(item.archivos[0]) } : undefined,
+  }))
+  : fichasIniciales.map(item => ({ ...item, imagen: media('catalogo/' + item.imagen) }))
 
 const query = useState('catalogue-query', () => '')
 const ready = useInteractive()
@@ -9,7 +19,7 @@ const matches = computed(() => {
   const needle = searchable(query.value)
   return species.filter(item => searchable([item.nombre, item.cardScientific, item.commercial].join(' ')).includes(needle))
 })
-usePageMeta('Catálogo forestal', 'Explora once especies maderables y consulta sus características, propiedades y fichas técnicas.', '/catalogo/')
+usePageMeta('Catálogo forestal', 'Explora especies maderables y consulta sus características, propiedades y fichas técnicas.', '/catalogo/')
 </script>
 
 <template>
@@ -28,7 +38,7 @@ usePageMeta('Catálogo forestal', 'Explora once especies maderables y consulta s
     <div class="cards-grid catalogue-grid">
       <article v-for="(item, index) in matches" :key="item.slug" :id="`especie-${item.slug}`" class="collection-card">
         <div class="catalogue-sample">
-          <img v-bind="media('catalogo/' + item.imagen)" :alt="`Muestra de madera de ${item.nombre}`"
+          <img v-bind="item.imagen" :alt="`Muestra de madera de ${item.nombre}`"
             sizes="(max-width: 510px) 92vw, (max-width: 780px) 45vw, (max-width: 1048px) 30vw, (max-width: 1440px) 23vw, 312px"
             :loading="index === 0 ? 'eager' : 'lazy'" :fetchpriority="index === 0 ? 'high' : undefined">
         </div>

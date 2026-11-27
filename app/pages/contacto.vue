@@ -4,6 +4,8 @@ import { contact, whatsappUrl } from '~/data/contact'
 import services from '~/data/services.json'
 
 const route = useRoute()
+const referencia = computed(() => [route.query.producto, route.query.especie].find(entrada => typeof entrada === 'string') as string | undefined)
+const detalle = computed(() => typeof route.query.detalle === 'string' ? route.query.detalle.slice(0, 500) : undefined)
 const quotationService = computed(() => services.items.find(service => service.id === route.query.servicio)?.title)
 const mapSlot = ref<HTMLElement>()
 const showMap = ref(false)
@@ -31,7 +33,7 @@ usePageMeta('Contacto', 'Consulta por productos y servicios de madera de Machu P
       <p>Cuéntanos qué producto o servicio de madera necesitas.</p>
     </header>
     <div class="shell contact-grid">
-      <QuotationForm :service="quotationService" />
+      <QuotationForm :service="quotationService" :referencia="referencia" :detalle="detalle" />
       <aside class="contact-info" aria-labelledby="contact-title">
         <h2 id="contact-title">Contacto directo</h2>
         <div class="contact-detail contact-detail--whatsapp">

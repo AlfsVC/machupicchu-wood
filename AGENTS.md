@@ -10,12 +10,15 @@ Rediseño corporativo en español del sitio público de Machu Picchu Wood Perú 
 - En la fase 4 se retiró la aprobación visual anterior. El rediseño en revisión comprende Inicio, cabecera, pie y componentes visuales globales. La extensión a las páginas internas y la publicación esperan aprobación explícita. [Revisión visual de fase 4](docs/phase-4-visual.md)
 - El formulario conserva los ocho campos originales y valida en Vue y TypeScript. La consulta se prepara para el WhatsApp principal, +51 998 412 111, mediante `wa.me` y `encodeURIComponent`. El usuario revisa y confirma el envío dentro de WhatsApp.
 
+## Gestión administrativa
+
+La implementación local autorizada incorpora el panel privado en Nuxt y su conexión al backend NestJS de Machu Picchu Wood. El formulario guarda las solicitudes y ofrece WhatsApp como paso opcional en la versión con servidor. Se preserva el flujo original en la salida estática. El contenido gestionado se publica vía API, conservando componentes, activos y direcciones existentes. Consulta docs/panel.md para ejecutar esta modalidad.
 ## Stack y arquitectura
 
 - Nuxt 4, Vue 3, TypeScript y Tailwind CSS 4 con el plugin de Vite. Gestionar dependencias con pnpm. Usar Lucide para iconos, GSAP para las animaciones justificadas y Playwright para QA funcional y visual.
 - Generar HTML estático en `.output/public` con `pnpm generate`. El hosting sirve archivos estáticos sin Node.js en producción. Declarar explícitamente las rutas de las fichas y probar la salida directamente, incluyendo entradas profundas y 404.
 - Seguir la estructura de Nuxt 4. Usar `app/pages`, `app/layouts`, `app/components`, `app/data` y `app/assets`. Mantener imágenes y documentos autorizados bajo `public`. Mantener las pruebas bajo `tests`.
-- No incorporar backend, PHP, API propia, base de datos, administración, autenticación, registro, carritos ni pagos. Usar estado local de Vue para filtros, navegación y galerías. Evitar Pinia y dependencias de React, Next.js o shadcn/ui.
+- En la salida estática original, conservar el funcionamiento sin servidor. En la modalidad con panel usar los endpoints del backend NestJS y el servidor Nuxt para la sesión. Usar estado local de Vue para filtros, navegación y galerías. Evitar Pinia y dependencias de React, Next.js o shadcn/ui.
 
 ## Convenciones de código y contenido
 
